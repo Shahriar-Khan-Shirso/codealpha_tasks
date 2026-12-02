@@ -1,0 +1,27 @@
+sequence,motif,position,match
+PSMF1_BOVIN,PKC phosphorylation (PS00005),60,SNK
+PSMF1_BOVIN,PKC phosphorylation (PS00005),75,SRK
+PSMF1_BOVIN,PKC phosphorylation (PS00005),161,TAR
+PSMF1_BOVIN,PKC phosphorylation (PS00005),177,TSR
+PSMF1_MOUSE,PKC phosphorylation (PS00005),47,SDK
+PSMF1_MOUSE,PKC phosphorylation (PS00005),60,SNK
+PSMF1_MOUSE,PKC phosphorylation (PS00005),123,TYK
+PSMF1_MOUSE,PKC phosphorylation (PS00005),162,TAR
+PSMF1_MOUSE,PKC phosphorylation (PS00005),173,SHR
+PSMF1_MOUSE,PKC phosphorylation (PS00005),178,TSR
+PSMF1_HUMAN,N-glycosylation (PS00001),150,NVSS
+PSMF1_HUMAN,PKC phosphorylation (PS00005),16,TCR
+PSMF1_HUMAN,PKC phosphorylation (PS00005),75,SRK
+PSMF1_HUMAN,PKC phosphorylation (PS00005),123,TYK
+PSMF1_HUMAN,PKC phosphorylation (PS00005),162,TAR
+PSMF1_HUMAN,PKC phosphorylation (PS00005),178,TSR
+PSMF1_RAT,PKC phosphorylation (PS00005),60,SNK
+PSMF1_RAT,PKC phosphorylation (PS00005),123,TYK
+PSMF1_RAT,PKC phosphorylation (PS00005),162,TAR
+PSMF1_RAT,PKC phosphorylation (PS00005),178,TSR
+PSMF1_RAT,PKC phosphorylation (PS00005),183,TWR
+PSMF1_PONAB,N-glycosylation (PS00001),150,NVSS
+PSMF1_PONAB,PKC phosphorylation (PS00005),75,SRK
+PSMF1_PONAB,PKC phosphorylation (PS00005),123,TYK
+PSMF1_PONAB,PKC phosphorylation (PS00005),162,TAR
+PSMF1_PONAB,PKC phosphorylation (PS00005),178,TSR
